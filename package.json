@@ -1,0 +1,20 @@
+
+{
+  "name": "bulugh-pages",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "cf:build": "npx @cloudflare/next-on-pages@1",
+    "etl": "ts-node ./scripts/etl-bulugh.ts"
+  },
+  "dependencies": {
+    "next": "15.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "ts-node": "10.9.2"
+  }
+}
